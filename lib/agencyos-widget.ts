@@ -9,7 +9,7 @@ export const AGENCYOS_WIDGET_ORIGIN = (
 
 export const AGENCYOS_PUBLIC_KEY =
   process.env.NEXT_PUBLIC_AGENCYOS_PUBLIC_KEY ??
-  'pk_dWMtvywtQv-BHZLH0gPSKuFBcyhJhNH8'
+  'pk_S_kggeJBN6K3Xogqsw7ju4wzFjFNo__L'
 
 export function agencyOsWidgetEnabled() {
   return AGENCYOS_WIDGET_ORIGIN.length > 0 && AGENCYOS_PUBLIC_KEY.length > 0
