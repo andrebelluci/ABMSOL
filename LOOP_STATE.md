@@ -107,3 +107,10 @@ Lista completa em `docs/INTAKE.md` § Pendências (P1 a P14). Bloqueantes agora:
 - **Escopo inicial:** auditoria visual/técnica das páginas atuais; sistema visual e ritmo; home; serviços; projetos; sobre; blog; responsividade, acessibilidade e performance.
 - **Regras:** mudanças pequenas e reversíveis; sem merge na main, sem deploy de produção; lint/build e comparação visual antes/depois. Distinguir projetos reais, próprios e conceitos; não inventar métricas, clientes ou credenciais.
 - **Próximo passo:** revisar assets e pipeline do Sol 3D, atualizar a especificação visual com base no código atual e iniciar a primeira entrega de design system/refino visual.
+
+
+### Auditoria inicial da logo — 15/12/2026
+
+- `public/logo/mark.svg` preserva os paths do desenho-fonte `docs/assets/logo_desenho_svg.svg`; não foi encontrada evidência de engrossamento geométrico no SVG exportado.
+- `public/models/sun-depth.glb` e `docs/assets/model_profundity.glb` possuem o mesmo SHA Git. O modelo de profundidade usado no render é idêntico ao arquivo-fonte versionado.
+- A sensação de volume adicional deve ser investigada no render (iluminação, material, câmera/perspectiva e ângulo), antes de alterar a malha. Nenhuma geometria original será sobrescrita.

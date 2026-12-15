@@ -54,3 +54,12 @@ Cada etapa terá commit(s) descritivos, resumo das mudanças, arquivos afetados,
 ## Primeira tarefa técnica
 
 Antes de alterar a geometria do sol, inspecionar `docs/assets/model_flat.glb`, `docs/assets/model_profundity.glb`, `public/models/sun-flat.glb`, `public/models/sun-depth.glb`, `scripts/prepare-sun-models.mjs` e `components/sun/SunPlate.tsx`. A alteração de espessura só será feita depois de identificar a transformação responsável e comparar a aparência em ângulos equivalentes.
+
+
+## Evidência inicial — auditoria da marca
+
+- `public/logo/mark.svg` mantém os mesmos caminhos geométricos do desenho-fonte `docs/assets/logo_desenho_svg.svg`; a diferença observada no código é normalização/limpeza do SVG, não um engrossamento evidente dos paths.
+- O GLB `public/models/sun-depth.glb` tem o mesmo SHA Git do arquivo-fonte `docs/assets/model_profundity.glb` (13739784 bytes). Portanto, esse modelo de profundidade não foi alterado pelo pipeline versionado.
+- O modelo plano derivado é separado e menor; não deve ser confundido com a geometria usada no render 3D principal.
+- A aparência mais “cheinha” pode vir de iluminação, material, ângulo/perspectiva, escala de câmera ou comparação com a versão original em outro ângulo. Não há evidência suficiente para editar a malha neste momento.
+- Próximo passo seguro: comparar capturas do render atual com o GLB-fonte em ângulo, escala e luz controlados. Só então ajustar material/iluminação/câmera ou, se a comparação provar, a geometria. Não modificar o GLB original por suposição.
