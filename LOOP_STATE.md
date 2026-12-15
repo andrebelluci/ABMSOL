@@ -93,3 +93,17 @@ Lista completa em `docs/INTAKE.md` § Pendências (P1 a P14). Bloqueantes agora:
 1. Apex ajustado na Vercel e sitemap enviado no Search Console (29/10/2026). `DESIGN.md` preenchido. Sem submissão ao Awwwards: o André quer refinar o site que já está no ar.
 2. `llms.txt` responde em `/llms.txt`. O Umami só entra com P11.
 3. Próximo trabalho: refino visual do que já foi construído (cursor, sol, scroll), com o site ao vivo e uma gravação curta de desktop.
+
+
+---
+
+## Redesign visual pós-publicação — dezembro/2026
+
+- **Branch de trabalho:** `design-review/abmsol-visual-refresh` (criada a partir de `main`; nenhuma alteração na main).
+- **Autorização:** André delegou autonomia para atualizar documentação e executar o redesign nessa branch, mantendo a identidade original. Feedback/correções serão comunicados pelo André.
+- **Direção aprovada pelo responsável:** preservar marinho, dourado, menta, linguagem editorial/assimétrica, Sol-Índice e logo 3D original. Não trocar por identidade clara genérica nem redesenhar a marca.
+- **Logo 3D:** investigar por que o modelo atual parece mais “cheinho”; comparar fontes `docs/assets/model_flat.glb` e `docs/assets/model_profundity.glb` com os derivados em `public/models/` e pipeline `scripts/prepare-sun-models.mjs`. Remover somente as alterações geométricas que engrossam/inflam o símbolo, mantendo o modelo original tridimensional. Não sobrescrever fontes.
+- **Fonte de verdade:** código, conteúdo e rotas atuais do site publicado. O BRIEF e as fases pré-lançamento são documentação histórica; seus itens só valem quando confirmados no produto atual.
+- **Escopo inicial:** auditoria visual/técnica das páginas atuais; sistema visual e ritmo; home; serviços; projetos; sobre; blog; responsividade, acessibilidade e performance.
+- **Regras:** mudanças pequenas e reversíveis; sem merge na main, sem deploy de produção; lint/build e comparação visual antes/depois. Distinguir projetos reais, próprios e conceitos; não inventar métricas, clientes ou credenciais.
+- **Próximo passo:** revisar assets e pipeline do Sol 3D, atualizar a especificação visual com base no código atual e iniciar a primeira entrega de design system/refino visual.

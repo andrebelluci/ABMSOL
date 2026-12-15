@@ -470,3 +470,37 @@ Ver `docs/phases/`. **Uma fase por sessão do phase-executor**, `qa-static-expor
 
 - Criar/verificar o **perfil no Google Meu Negócio** (área de atendimento: São José do Rio Preto, SP) — ajuda o SEO local sem depender do site.
 - Colocar o **link do Instagram no rodapé** somente quando o perfil existir e tiver conteúdo (hoje o campo fica vazio; nada de ícone social sem destino real).
+
+
+---
+
+## ADENDO — REDESIGN DO SITE PUBLICADO (dezembro/2026)
+
+Este adendo substitui decisões de layout que descrevem o site como se ainda fosse um projeto pré-implementação. A implementação publicada é a fonte de verdade para conteúdo, rotas, componentes, comportamento e assets existentes. Não reconstruir o site a partir das fases antigas.
+
+### Direção preservada
+- Preservar a identidade ABMSOL: marinho profundo, dourado, menta, tipografia display/editorial, linhas técnicas e Sol-Índice.
+- Preservar o símbolo/logo oficial e sua versão tridimensional. Não redesenhar, arredondar, engrossar, inflar ou alterar a proporção dos elementos da marca.
+- Revisar o modelo 3D comparando os arquivos-fonte originais em `docs/assets/model_flat.glb` e `docs/assets/model_profundity.glb` com os derivados em `public/models/`. Identificar exatamente quais operações do pipeline alteram espessura, raio, bevel, escala ou normais. Reverter somente as alterações que deixam o símbolo visualmente mais “cheio”, mantendo o 3D original. Preservar os arquivos-fonte e documentar o pipeline reversível.
+- Não substituir o conceito por template claro, split cream genérico, glassmorphism, gradientes decorativos ou cards arredondados.
+
+### Diagnóstico do site existente
+O site publicado já possui páginas de Serviços, Projetos, Sobre e Blog, home com hero interativo, Sol-Índice/sol 3D, footer e componentes próprios. As fases 01–06 originais são histórico de construção, não tarefas a executar novamente. A revisão deve partir do código e das capturas atuais, não dos placeholders e páginas planejadas no brief inicial.
+
+### Mudanças de design previstas
+1. **Sistema visual:** manter o marinho como base dominante; introduzir superfícies secundárias e variações tonais com parcimônia para criar ritmo entre seções. Não impor uma divisão fixa 55/25/10/6/4 nem clarear todas as páginas. Definir tokens após auditoria de contraste e captura real.
+2. **Hierarquia:** ajustar escala tipográfica, largura de leitura, espaçamentos, densidade e relação título/corpo/CTA; evitar microtexto excessivo e blocos lineares repetitivos.
+3. **Ritmo de página:** alternar composição, escala, fundos tonais, demonstrações e respiros sem quebrar a unidade do Sol-Índice.
+4. **Home:** tornar a proposta de valor e a sequência problema → solução → prova → método → contato mais imediatas. Preservar o hero e seu elemento 3D enquanto se corrige hierarquia, sobreposição, responsividade e legibilidade.
+5. **Serviços:** tornar as famílias de oferta mais escaneáveis e explicitar problema resolvido, entrega e próximo passo, sem inventar preços ou promessas.
+6. **Projetos:** ampliar e qualificar as demonstrações reais. Distinguir explicitamente projeto entregue, produto próprio e conceito; nunca apresentar conceito como cliente ou resultado comprovado.
+7. **Sobre:** preservar a trajetória e a voz pessoal; melhorar composição, fotografia existente e leitura sem inventar credenciais.
+8. **Blog:** manter as rotas e conteúdos que existem no produto atual; melhorar capa, metadados, largura de leitura, tipografia e navegação. Conferir fontes e dados dos artigos antes de apresentá-los como evidência.
+9. **Responsividade e acessibilidade:** validar 375, 768, 1280 e 1920 px; teclado, foco, reduced-motion, alvos de toque e contraste WCAG. Não usar cor como único indicador.
+10. **Performance:** manter Next.js 16, export estático e limites existentes; não adicionar dependências, WebGL ou animações sem benefício mensurável.
+
+### Critério de decisão
+Cada mudança deve resolver um problema observável no site atual. Evitar redesign cosmético sem ganho de legibilidade, diferenciação, compreensão da oferta ou conversão. Comparar antes/depois em desktop e mobile e registrar evidências e limitações de QA.
+
+### Fluxo desta revisão
+Trabalhar exclusivamente na branch `design-review/abmsol-visual-refresh`. Atualizar documentação desatualizada antes de grandes mudanças; implementar em commits pequenos; executar lint/build e inspeção visual por etapa. Não fazer push na `main`, não fazer merge e não publicar produção. O responsável pelo repositório revisa e faz pull/merge.

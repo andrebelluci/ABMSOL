@@ -113,3 +113,15 @@ Ativo **somente** em `(pointer: fine) and (hover: hover) and (min-width: 1280px)
 | Hero | tipográfico + Sol-Índice SVG | split cream, vídeo, arco, linha+chips |
 | Paleta | marinho + dourado + menta | creme/mauve/bronze de clínicas |
 | Tipografia | Syne + Instrument Sans + JetBrains Mono; wordmark SVG em curvas | pares dos demais projetos (serifadas de clínica, Exo 2+Urbanist) |
+
+
+---
+
+## ADENDO — PRESERVAÇÃO DA MARCA NO REDESIGN
+
+- O Sol-Índice e o símbolo 3D atual são ativos proprietários da ABMSOL e devem permanecer reconhecíveis.
+- A solicitação do responsável é manter a logo original, removendo alterações posteriores que deixaram o desenho mais espesso/volumoso (“cheinho”). Não interpretar isso como pedido para achatar o modelo ou remover o acabamento 3D.
+- Antes de editar, comparar os GLBs originais em `docs/assets/` com os derivados `public/models/sun-flat.glb` e `public/models/sun-depth.glb`, além de revisar `scripts/prepare-sun-models.mjs`, `components/sun/SunPlate.tsx` e `components/sun/sun-stage.ts`.
+- Não substituir assets-fonte. Gerar derivados em separado, registrar parâmetros e validar visualmente em ângulos equivalentes.
+- Preservar paleta semântica: marinho = base; dourado = trilha/marca; menta = estado validado. Evitar aumentar peso visual do símbolo por espessura, bevel ou escala sem justificativa.
+- No redesign, a diferenciação deve vir da composição editorial, hierarquia, ritmo e demonstração de trabalho — não de adicionar efeitos ao símbolo.
